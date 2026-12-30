@@ -1,0 +1,6 @@
+{
+  "appId": "com.mh70.game",
+  "appName": "MH70",
+  "webDir": "www",
+  "bundledWebRuntime": false
+}
